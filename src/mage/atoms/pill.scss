@@ -1,0 +1,71 @@
+@import '../sub-atomic/variables.scss';
+@import '../sub-atomic/mixins.scss';
+
+.pill {
+  display: inline-block;
+  padding: 0.25rem 1rem;
+  border-radius: 999px;
+  background: $primary-color;
+  color: #fff;
+  font-size: 0.875rem;
+  font-family: $font-stack;
+  border: none;
+  font-weight: 500;
+  line-height: 1.2;
+
+  // Size variations
+  &--small {
+    padding: 0.125rem 0.75rem;
+    font-size: 0.75rem;
+  }
+
+  &--large {
+    padding: 0.5rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  // Color variations
+  &--secondary {
+    background: $secondary-color;
+  }
+
+  &--success {
+    background: #10b981;
+  }
+
+  &--warning {
+    background: #f59e0b;
+    color: #000;
+  }
+
+  &--error {
+    background: #ef4444;
+  }
+
+  // Style variations
+  &--outlined {
+    background: transparent;
+    border: 2px solid $primary-color;
+    color: $primary-color;
+
+    &.pill--secondary {
+      border-color: $secondary-color;
+      color: $secondary-color;
+    }
+
+    &.pill--success {
+      border-color: #10b981;
+      color: #10b981;
+    }
+
+    &.pill--warning {
+      border-color: #f59e0b;
+      color: #f59e0b;
+    }
+
+    &.pill--error {
+      border-color: #ef4444;
+      color: #ef4444;
+    }
+  }
+}

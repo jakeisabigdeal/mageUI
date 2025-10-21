@@ -1,0 +1,54 @@
+// Void Mage Theme Variables
+// Dark, mysterious theme with deep purples and blacks
+
+// Colors
+$primary-color: #6b46c1;
+$secondary-color: #2d3748;
+$accent-color: #9f7aea;
+$text-color: #f7fafc;
+$text-color-light: #cbd5e0;
+$bg-color: #1a202c;
+$bg-color-light: #2d3748;
+$border-color: #4a5568;
+
+// Typography
+$font-stack: 'Open Sans', Arial, sans-serif;
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.5rem;
+$font-weight-thin: 100;
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+$font-weight-black: 900;
+$line-height-base: 1.5;
+$line-height-tight: 1.25;
+
+// Spacing
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2rem;
+$spacing-xxl: 3rem;
+
+// Border Radius
+$border-radius-sm: 4px;
+$border-radius-md: 6px;
+$border-radius-lg: 8px;
+$border-radius-xl: 12px;
+
+// Shadows
+$shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+$shadow-md: 0 4px 6px rgba(0, 0, 0, 0.5);
+$shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.6);
+
+// Transitions
+$transition-fast: all 0.15s ease;
+$transition-base: all 0.2s ease;
+$transition-slow: all 0.3s ease;

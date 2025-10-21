@@ -1,0 +1,16 @@
+@import '../sub-atomic/variables.scss';
+@import '../sub-atomic/mixins.scss';
+
+.tooltip {
+  position: absolute;
+  background: $secondary-color;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-family: $font-stack;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1001;
+  @include transition(opacity);
+  opacity: 0.95;
+}

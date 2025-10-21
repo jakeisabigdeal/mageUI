@@ -1,0 +1,8 @@
+// SCSS Functions
+@function rem($px, $base: 16) {
+  @return ($px / $base) * 1rem;
+}
+
+@function darken-color($color, $amount) {
+  @return darken($color, $amount);
+}

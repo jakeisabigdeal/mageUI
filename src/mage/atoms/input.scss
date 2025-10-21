@@ -1,0 +1,71 @@
+@import '../sub-atomic/_variables.scss';
+@import '../sub-atomic/_mixins.scss';
+
+.input {
+  padding: $spacing-sm $spacing-md;
+  border: 1px solid $border-color;
+  border-radius: $border-radius-md;
+  font-family: $font-stack;
+  font-size: $font-size-base;
+  outline: none;
+  background: $bg-color;
+  color: $text-color;
+  @include transition($transition-base);
+
+  &:focus {
+    border-color: $primary-color;
+    box-shadow: 0 0 0 2px rgba($primary-color, 0.2);
+  }
+
+  &::placeholder {
+    color: $text-color-light;
+  }
+
+  // Size variations
+  &--small {
+    padding: $spacing-xs $spacing-sm;
+    font-size: $font-size-sm;
+  }
+
+  &--large {
+    padding: $spacing-md $spacing-lg;
+    font-size: $font-size-lg;
+  }
+
+  // State variations
+  &--error {
+    border-color: $accent-color;
+
+    &:focus {
+      border-color: $accent-color;
+      box-shadow: 0 0 0 2px rgba($accent-color, 0.2);
+    }
+  }
+
+  &--success {
+    border-color: #28a745;
+
+    &:focus {
+      border-color: #28a745;
+      box-shadow: 0 0 0 2px rgba(#28a745, 0.2);
+    }
+  }
+
+  &--disabled {
+    background: $bg-color-light;
+    border-color: $border-color;
+    color: $text-color-light;
+    cursor: not-allowed;
+    opacity: 0.6;
+
+    &:focus {
+      border-color: $border-color;
+      box-shadow: none;
+    }
+  }
+
+  // Layout variations
+  &--full-width {
+    width: 100%;
+  }
+}

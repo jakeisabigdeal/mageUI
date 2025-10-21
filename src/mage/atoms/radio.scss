@@ -1,0 +1,55 @@
+@import '../sub-atomic/variables.scss';
+@import '../sub-atomic/mixins.scss';
+
+.radio {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: $font-stack;
+  font-size: 1rem;
+
+  input[type='radio'] {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid $secondary-color;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+    background: #fff;
+    transition: border-color 0.3s;
+
+    &:checked {
+      border-color: $primary-color;
+      background: $primary-color;
+    }
+  }
+
+  // Size variations
+  &--small {
+    font-size: 0.875rem;
+
+    input[type='radio'] {
+      width: 14px;
+      height: 14px;
+    }
+  }
+
+  &--large {
+    font-size: 1.125rem;
+
+    input[type='radio'] {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  // State variations
+  &--disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+
+    input[type='radio'] {
+      cursor: not-allowed;
+    }
+  }
+}

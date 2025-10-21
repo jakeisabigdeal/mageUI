@@ -1,0 +1,25 @@
+@import '../sub-atomic/_variables.scss';
+@import '../sub-atomic/_mixins.scss';
+
+.image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+
+  &--rounded {
+    border-radius: $border-radius-md;
+  }
+
+  &--circle {
+    border-radius: 50%;
+  }
+
+  &--shadow {
+    box-shadow: $shadow-md;
+  }
+
+  &--responsive {
+    width: 100%;
+    height: auto;
+  }
+}

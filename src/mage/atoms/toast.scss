@@ -1,0 +1,51 @@
+@import '../sub-atomic/variables.scss';
+@import '../sub-atomic/mixins.scss';
+
+.toast {
+  min-width: 200px;
+  max-width: 400px;
+  padding: 1rem 1.5rem;
+  background: $secondary-color;
+  color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: $font-stack;
+  font-size: 1rem;
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 1000;
+  @include transition(opacity);
+  opacity: 0.95;
+
+  // Color variations
+  &--success {
+    background: #10b981;
+  }
+
+  &--warning {
+    background: #f59e0b;
+    color: #000;
+  }
+
+  &--error {
+    background: #ef4444;
+  }
+
+  &--info {
+    background: #3b82f6;
+  }
+
+  // Size variations
+  &--small {
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    min-width: 150px;
+  }
+
+  &--large {
+    padding: 1.25rem 2rem;
+    font-size: 1.125rem;
+    min-width: 300px;
+  }
+}

@@ -1,0 +1,15 @@
+// CSS Reset for SCSS
+@import '_variables.scss';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: $font-stack;
+  background: #fff;
+}
