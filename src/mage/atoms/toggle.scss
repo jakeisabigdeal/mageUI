@@ -1,18 +1,18 @@
-@import '../sub-atomic/variables.scss';
-@import '../sub-atomic/mixins.scss';
+@use '../sub-atomic/_variables.scss' as *;
+@use '../sub-atomic/_mixins.scss' as *;
 
 .toggle {
   display: inline-block;
   width: 48px;
   height: 24px;
-  background: $secondary-color;
+  background: var(--secondary-color);
   border-radius: 12px;
   position: relative;
   cursor: pointer;
   transition: background 0.3s;
 
   &.active {
-    background: $primary-color;
+    background: var(--primary-color);
   }
 
   .toggle-knob {
@@ -21,7 +21,7 @@
     left: 2px;
     width: 20px;
     height: 20px;
-    background: #fff;
+    background: var(--bg-color);
     border-radius: 50%;
     transition: left 0.3s;
   }

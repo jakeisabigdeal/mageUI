@@ -6,6 +6,7 @@ import router from './router'
 
 import '@/mage/sub-atomic/reset.scss'
 import '@/mage/sub-atomic/fonts.scss'
+import '@/mage/sub-atomic/_themes.scss'
 
 const app = createApp(App)
 

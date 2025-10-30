@@ -1,65 +1,65 @@
-@import '../sub-atomic/_variables.scss';
-@import '../sub-atomic/_mixins.scss';
+@use '../sub-atomic/_variables.scss' as *;
+@use '../sub-atomic/_mixins.scss' as *;
 
 .input {
-  padding: $spacing-sm $spacing-md;
-  border: 1px solid $border-color;
-  border-radius: $border-radius-md;
-  font-family: $font-stack;
-  font-size: $font-size-base;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
   outline: none;
-  background: $bg-color;
-  color: $text-color;
-  @include transition($transition-base);
+  background: var(--bg-color);
+  color: var(--font-color-primary);
+  transition: var(--transition-base, all 0.2s ease);
 
   &:focus {
-    border-color: $primary-color;
-    box-shadow: 0 0 0 2px rgba($primary-color, 0.2);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary-color), transparent 80%);
   }
 
   &::placeholder {
-    color: $text-color-light;
+    color: var(--font-color-secondary);
   }
 
   // Size variations
   &--small {
-    padding: $spacing-xs $spacing-sm;
-    font-size: $font-size-sm;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: var(--font-size-sm);
   }
 
   &--large {
-    padding: $spacing-md $spacing-lg;
-    font-size: $font-size-lg;
+    padding: var(--spacing-md) var(--spacing-lg);
+    font-size: var(--font-size-lg);
   }
 
   // State variations
   &--error {
-    border-color: $accent-color;
+    border-color: var(--error-color);
 
     &:focus {
-      border-color: $accent-color;
-      box-shadow: 0 0 0 2px rgba($accent-color, 0.2);
+      border-color: var(--error-color);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--error-color), transparent 80%);
     }
   }
 
   &--success {
-    border-color: #28a745;
+    border-color: var(--success-color);
 
     &:focus {
-      border-color: #28a745;
-      box-shadow: 0 0 0 2px rgba(#28a745, 0.2);
+      border-color: var(--success-color);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--success-color), transparent 80%);
     }
   }
 
   &--disabled {
-    background: $bg-color-light;
-    border-color: $border-color;
-    color: $text-color-light;
+    background: var(--bg-color-light);
+    border-color: var(--border-color);
+    color: var(--font-color-secondary);
     cursor: not-allowed;
     opacity: 0.6;
 
     &:focus {
-      border-color: $border-color;
+      border-color: var(--border-color);
       box-shadow: none;
     }
   }

@@ -41,6 +41,7 @@ src/mage/
 ## 🎨 Design System Variables
 
 ### Colors
+
 ```scss
 // Primary colors
 $primary-color: #42b983;
@@ -69,20 +70,21 @@ $border-color-light: #f0f0f0;
 ```
 
 ### Typography
+
 ```scss
 // Font stacks
 $font-stack: 'Open Sans', Arial, sans-serif;
 $font-stack-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
 
 // Font sizes
-$font-size-xs: 0.75rem;    // 12px
-$font-size-sm: 0.875rem;   // 14px
-$font-size-base: 1rem;     // 16px
-$font-size-lg: 1.25rem;    // 20px
-$font-size-xl: 1.5rem;     // 24px
-$font-size-2xl: 2rem;      // 32px
-$font-size-3xl: 2.5rem;    // 40px
-$font-size-4xl: 3rem;      // 48px
+$font-size-xs: 0.75rem; // 12px
+$font-size-sm: 0.875rem; // 14px
+$font-size-base: 1rem; // 16px
+$font-size-lg: 1.25rem; // 20px
+$font-size-xl: 1.5rem; // 24px
+$font-size-2xl: 2rem; // 32px
+$font-size-3xl: 2.5rem; // 40px
+$font-size-4xl: 3rem; // 48px
 
 // Font weights
 $font-weight-thin: 100;
@@ -106,35 +108,37 @@ $letter-spacing-wide: 0.025em;
 ```
 
 ### Spacing
+
 ```scss
 // Spacing scale
-$spacing-xs: 0.25rem;     // 4px
-$spacing-sm: 0.5rem;      // 8px
-$spacing-md: 1rem;        // 16px
-$spacing-lg: 1.5rem;      // 24px
-$spacing-xl: 2rem;        // 32px
-$spacing-xxl: 3rem;       // 48px
-$spacing-3xl: 4rem;       // 64px
-$spacing-4xl: 6rem;       // 96px
-$spacing-5xl: 8rem;       // 128px
+$spacing-xs: 0.25rem; // 4px
+$spacing-sm: 0.5rem; // 8px
+$spacing-md: 1rem; // 16px
+$spacing-lg: 1.5rem; // 24px
+$spacing-xl: 2rem; // 32px
+$spacing-xxl: 3rem; // 48px
+$spacing-3xl: 4rem; // 64px
+$spacing-4xl: 6rem; // 96px
+$spacing-5xl: 8rem; // 128px
 
 // Pixel-based spacing utilities
-$spacing-1: 0.25rem;      // 4px
-$spacing-2: 0.5rem;       // 8px
-$spacing-3: 0.75rem;      // 12px
-$spacing-4: 1rem;         // 16px
-$spacing-5: 1.25rem;      // 20px
-$spacing-6: 1.5rem;       // 24px
-$spacing-8: 2rem;         // 32px
-$spacing-10: 2.5rem;      // 40px
-$spacing-12: 3rem;        // 48px
-$spacing-16: 4rem;        // 64px
-$spacing-20: 5rem;        // 80px
-$spacing-24: 6rem;        // 96px
-$spacing-32: 8rem;        // 128px
+$spacing-1: 0.25rem; // 4px
+$spacing-2: 0.5rem; // 8px
+$spacing-3: 0.75rem; // 12px
+$spacing-4: 1rem; // 16px
+$spacing-5: 1.25rem; // 20px
+$spacing-6: 1.5rem; // 24px
+$spacing-8: 2rem; // 32px
+$spacing-10: 2.5rem; // 40px
+$spacing-12: 3rem; // 48px
+$spacing-16: 4rem; // 64px
+$spacing-20: 5rem; // 80px
+$spacing-24: 6rem; // 96px
+$spacing-32: 8rem; // 128px
 ```
 
 ### Other Design Tokens
+
 ```scss
 // Border radius
 $border-radius-sm: 4px;
@@ -194,27 +198,34 @@ $grid-cols-2: 2;
 mageUI includes 7 distinct themes, each with unique color palettes and styling:
 
 ### Fire Theme (Default)
+
 - **Primary**: Warm orange (#ff6b35)
 - **Secondary**: Deep orange (#f7931e)
 - **Accent**: Bright red (#ff4757)
 - **Background**: Warm cream (#fff8f3)
 
 ### Void Theme
+
 - Dark, mysterious theme with deep purples and blacks
 
 ### Shadow Theme
+
 - Subtle grays and muted tones
 
 ### Ice Theme
+
 - Cool blues and icy whites
 
 ### Arcane Theme
+
 - Magical purples and mystical colors
 
 ### Celestial Theme
+
 - Starry blues and cosmic colors
 
 ### Glass Cannon Theme
+
 - Fragile, crystalline appearance
 
 ## 🧩 Using mageUI Components
@@ -244,22 +255,22 @@ mageUI includes 7 distinct themes, each with unique color palettes and styling:
 
 ### Available Components
 
-| Component | Class | Description |
-|-----------|-------|-------------|
-| Button | `.button` | Primary action button |
-| Card | `.card` | Content container |
-| Input | `.input` | Text input field |
-| Checkbox | `.checkbox` | Checkbox input |
-| Radio | `.radio` | Radio button input |
-| Toggle | `.toggle` | Switch/toggle component |
-| Toast | `.toast` | Notification message |
-| Tooltip | `.tooltip` | Hover information |
-| Pill | `.pill` | Status/tag indicator |
-| Links | `.link` | Styled anchor tags |
-| Labels | `.label` | Form labels |
-| Headings | `h1, h2, h3, h4, h5, h6` | Typography hierarchy |
-| Image | `.image` | Responsive images |
-| Flex Helper | `.flex` | Flexbox utilities |
+| Component   | Class                    | Description             |
+| ----------- | ------------------------ | ----------------------- |
+| Button      | `.button`                | Primary action button   |
+| Card        | `.card`                  | Content container       |
+| Input       | `.input`                 | Text input field        |
+| Checkbox    | `.checkbox`              | Checkbox input          |
+| Radio       | `.radio`                 | Radio button input      |
+| Toggle      | `.toggle`                | Switch/toggle component |
+| Toast       | `.toast`                 | Notification message    |
+| Tooltip     | `.tooltip`               | Hover information       |
+| Pill        | `.pill`                  | Status/tag indicator    |
+| Links       | `.link`                  | Styled anchor tags      |
+| Labels      | `.label`                 | Form labels             |
+| Headings    | `h1, h2, h3, h4, h5, h6` | Typography hierarchy    |
+| Image       | `.image`                 | Responsive images       |
+| Flex Helper | `.flex`                  | Flexbox utilities       |
 
 ### Component Variants
 
@@ -287,9 +298,15 @@ mageUI provides useful SCSS mixins in `_mixins.scss`:
 @include transition($transition-base);
 
 // Responsive breakpoints
-@include respond-to(sm) { /* mobile styles */ }
-@include respond-to(md) { /* tablet styles */ }
-@include respond-to(lg) { /* desktop styles */ }
+@include respond-to(sm) {
+  /* mobile styles */
+}
+@include respond-to(md) {
+  /* tablet styles */
+}
+@include respond-to(lg) {
+  /* desktop styles */
+}
 
 // Flexbox utilities
 @include flex-center;
@@ -300,6 +317,7 @@ mageUI provides useful SCSS mixins in `_mixins.scss`:
 ## 📝 Best Practices
 
 ### ✅ DO:
+
 - Use mageUI component classes directly in templates
 - Import theme bundles for custom component styling
 - Use mageUI variables for any custom values
@@ -307,6 +325,7 @@ mageUI provides useful SCSS mixins in `_mixins.scss`:
 - Use semantic color variables (`$success-color`, `$error-color`, etc.)
 
 ### ❌ DON'T:
+
 - Create custom CSS classes outside the mage folder
 - Override mageUI component styles with external CSS
 - Use hardcoded colors, spacing, or typography values

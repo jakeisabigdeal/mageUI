@@ -65,7 +65,7 @@ defineEmits<{
 </script>
 
 <style scoped lang="scss">
-@import '@/mage/sub-atomic/_variables.scss';
+@use '@/mage/sub-atomic/_variables.scss' as *;
 
 .drawer {
   position: fixed;
@@ -73,8 +73,8 @@ defineEmits<{
   right: 0;
   bottom: 0;
   width: 400px;
-  border-left: 1px solid $border-color;
-  background: $bg-color-light;
+  border-left: 1px solid var(--border-color);
+  background: var(--bg-color-light);
   font-size: 0.95em;
   z-index: 1000;
   display: flex;
@@ -88,16 +88,16 @@ defineEmits<{
   flex-direction: column;
   h3 {
     padding: 0.5rem 1rem;
-    background: $bg-color;
+    background: var(--bg-color);
     margin: 0;
     font-size: 1em;
     font-weight: bold;
-    color: $text-color;
+    color: var(--font-color-primary);
   }
 }
 
 .configurator {
-  border-bottom: 1px solid $border-color;
+  border-bottom: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
 
@@ -117,7 +117,7 @@ defineEmits<{
         display: block;
         margin-bottom: 0.25rem;
         font-weight: 500;
-        color: $text-color;
+        color: var(--font-color-primary);
         text-align: left;
         width: 100%;
       }
@@ -126,12 +126,12 @@ defineEmits<{
       input {
         width: 100%;
         padding: 0.25rem 0.5rem;
-        border: 1px solid $border-color;
-        border-radius: $border-radius-sm;
-        background: $bg-color;
-        color: $text-color;
+        border: 1px solid var(--border-color);
+        border-radius: var(--border-radius-sm);
+        background: var(--bg-color);
+        color: var(--font-color-primary);
         &:focus {
-          border-color: $primary-color;
+          border-color: var(--primary-color);
           outline: none;
         }
       }
@@ -144,12 +144,12 @@ defineEmits<{
     flex: 1;
     margin: 0;
     padding: 1rem;
-    background: $bg-color;
+    background: var(--bg-color);
     overflow-y: auto;
     code {
       font-family: monospace;
       font-size: 0.9em;
-      color: $text-color;
+      color: var(--font-color-primary);
     }
   }
 
@@ -157,16 +157,16 @@ defineEmits<{
     float: right;
     padding: 0.25rem 0.5rem;
     font-size: 0.8em;
-    border: 1px solid $border-color;
-    background: $bg-color-light;
-    border-radius: $border-radius-sm;
+    border: 1px solid var(--border-color);
+    background: var(--bg-color-light);
+    border-radius: var(--border-radius-sm);
     cursor: pointer;
-    color: $text-color;
-    transition: $transition-fast;
+    color: var(--font-color-primary);
+    transition: var(--transition-fast);
     &:hover {
-      background: $primary-color;
-      color: $bg-color;
-      border-color: $primary-color;
+      background: var(--primary-color);
+      color: var(--bg-color);
+      border-color: var(--primary-color);
     }
   }
 }

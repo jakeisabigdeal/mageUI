@@ -1,14 +1,14 @@
-@import '../sub-atomic/variables.scss';
-@import '../sub-atomic/mixins.scss';
+@use '../sub-atomic/_variables.scss' as *;
+@use '../sub-atomic/_mixins.scss' as *;
 
 .label {
   display: inline-block;
   padding: 0.25rem 0.75rem;
   border-radius: 4px;
-  background: $secondary-color;
-  color: #fff;
+  background: var(--secondary-color);
+  color: var(--font-color-primary);
   font-size: 0.875rem;
-  font-family: $font-stack;
+  font-family: var(--font-family);
   font-weight: 500;
 
   // Size variations
@@ -24,23 +24,27 @@
 
   // Color variations
   &--primary {
-    background: $primary-color;
+    background: var(--primary-color);
+    color: var(--font-color-inverse);
   }
 
   &--success {
-    background: #10b981;
+    background: var(--success-color, #10b981);
+    color: var(--font-color-inverse);
   }
 
   &--warning {
-    background: #f59e0b;
-    color: #000;
+    background: var(--warning-color, #f59e0b);
+    color: var(--font-color-primary);
   }
 
   &--error {
-    background: #ef4444;
+    background: var(--error-color, #ef4444);
+    color: var(--font-color-inverse);
   }
 
   &--info {
-    background: #3b82f6;
+    background: var(--info-color, #3b82f6);
+    color: var(--font-color-inverse);
   }
 }

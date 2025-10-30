@@ -1,69 +1,69 @@
-@import '../sub-atomic/themes/_fire.scss';
-@import '../sub-atomic/_mixins.scss';
+@use '../sub-atomic/_variables.scss' as *;
+@use '../sub-atomic/_mixins.scss' as *;
 
 .button {
-  padding: $spacing-sm $spacing-lg;
-  background: $primary-color;
-  color: $bg-color;
-  border: 1px solid $primary-color;
-  border-radius: $border-radius-md;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background: var(--primary-color);
+  color: var(--font-color-primary);
+  border: 1px solid var(--primary-color);
+  border-radius: var(--border-radius-md);
   cursor: pointer;
-  font-family: $font-stack;
-  font-size: $font-size-base;
-  font-weight: $font-weight-medium;
-  @include transition($transition-base);
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium, 500);
+  transition: var(--transition-base, all 0.2s ease);
 
   &:hover {
-    background: darken($primary-color, 10%);
-    border-color: darken($primary-color, 10%);
+    background: color-mix(in srgb, var(--primary-color), black 10%);
+    border-color: color-mix(in srgb, var(--primary-color), black 10%);
   }
 
   &:focus {
     outline: none;
-    box-shadow: 0 0 0 2px rgba($primary-color, 0.3);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary-color), transparent 70%);
   }
 
   // Variations
   &--secondary {
-    background: $secondary-color;
-    border-color: $secondary-color;
-    color: $bg-color;
+    background: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--font-color-primary);
 
     &:hover {
-      background: lighten($secondary-color, 10%);
-      border-color: lighten($secondary-color, 10%);
+      background: color-mix(in srgb, var(--secondary-color), white 10%);
+      border-color: color-mix(in srgb, var(--secondary-color), white 10%);
     }
 
     &:focus {
-      box-shadow: 0 0 0 2px rgba($secondary-color, 0.3);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--secondary-color), transparent 70%);
     }
   }
 
   &--warning {
-    background: $accent-color;
-    border-color: $accent-color;
-    color: $bg-color;
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--font-color-primary);
 
     &:hover {
-      background: darken($accent-color, 10%);
-      border-color: darken($accent-color, 10%);
+      background: color-mix(in srgb, var(--accent-color), black 10%);
+      border-color: color-mix(in srgb, var(--accent-color), black 10%);
     }
 
     &:focus {
-      box-shadow: 0 0 0 2px rgba($accent-color, 0.3);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-color), transparent 70%);
     }
   }
 
   &--disabled {
-    background: $text-color-light;
-    border-color: $text-color-light;
-    color: $bg-color;
+    background: var(--font-color-secondary);
+    border-color: var(--font-color-secondary);
+    color: var(--bg-color);
     cursor: not-allowed;
     opacity: 0.6;
 
     &:hover {
-      background: $text-color-light;
-      border-color: $text-color-light;
+      background: var(--font-color-secondary);
+      border-color: var(--font-color-secondary);
     }
   }
 }

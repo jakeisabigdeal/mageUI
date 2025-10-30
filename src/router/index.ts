@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
 const routes = [
+  { path: '/', component: () => import('../components/IntroductionView.vue') },
   { path: '/button', component: () => import('../components/ButtonDemo.vue') },
   { path: '/card', component: () => import('../components/CardDemo.vue') },
   { path: '/checkbox', component: () => import('../components/CheckboxDemo.vue') },
@@ -10,6 +11,7 @@ const routes = [
   { path: '/labels', component: () => import('../components/LabelsDemo.vue') },
   { path: '/links', component: () => import('../components/LinksDemo.vue') },
   { path: '/pill', component: () => import('../components/PillDemo.vue') },
+  { path: '/playground', component: () => import('../components/PlaygroundDemo.vue') },
   { path: '/radio', component: () => import('../components/RadioDemo.vue') },
   { path: '/toast', component: () => import('../components/ToastDemo.vue') },
   { path: '/toggle', component: () => import('../components/ToggleDemo.vue') },

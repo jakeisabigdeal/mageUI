@@ -1,7 +1,5 @@
 <template>
   <div class="demo-container">
-    <h2>Radio Component Demo</h2>
-
     <!-- Interactive Demo -->
     <div class="interactive-demo">
       <h3>Interactive Radio Preview</h3>
@@ -197,8 +195,8 @@ const copyHtml = () => {
 </script>
 
 <style scoped lang="scss">
-@import '@/mage/sub-atomic/_variables.scss';
-@import '@/mage/atoms/radio.scss';
+@use '@/mage/sub-atomic/_variables.scss' as *;
+@use '@/mage/atoms/radio.scss' as *;
 
 .demo-container {
   padding: 2rem;
@@ -208,26 +206,26 @@ const copyHtml = () => {
 
   h2 {
     margin-bottom: 2rem;
-    color: $text-color;
+    color: var(--font-color-primary);
   }
 
   .interactive-demo {
     margin-bottom: 3rem;
     padding: 2rem;
-    background: $bg-color-light;
-    border-radius: 8px;
-    border: 1px solid $border-color;
+    background: var(--bg-color-light);
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--border-color);
 
     h3 {
       margin-bottom: 1rem;
-      color: $text-color;
+      color: var(--font-color-primary);
     }
 
     .preview-area {
       padding: 2rem;
-      background: $bg-color;
-      border-radius: $border-radius-sm;
-      border: 1px solid $border-color;
+      background: var(--bg-color);
+      border-radius: var(--border-radius-sm);
+      border: 1px solid var(--border-color);
       text-align: center;
 
       .radio-group {
@@ -244,8 +242,8 @@ const copyHtml = () => {
 
     h3 {
       margin-bottom: 1.5rem;
-      color: $text-color-light;
-      border-bottom: 2px solid $border-color;
+      color: var(--font-color-secondary);
+      border-bottom: 2px solid var(--border-color);
       padding-bottom: 0.5rem;
     }
 

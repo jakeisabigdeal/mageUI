@@ -43,8 +43,8 @@ const copyHtml = () => {
 </script>
 
 <style scoped lang="scss">
-@import '@/mage/sub-atomic/_variables.scss';
-@import '@/mage/atoms/card.scss';
+@use '@/mage/sub-atomic/_variables.scss' as *;
+@use '@/mage/atoms/card.scss' as *;
 .demo-container {
   padding: 2rem;
   padding-right: 420px; /* 400px rail + 20px spacing */

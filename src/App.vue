@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { ref, onMounted, watch } from 'vue'
 
-const mageType = ref('fire')
+const mageType = ref(localStorage.getItem('mageType') || 'fire')
 const navItems = [
+  { name: 'Introduction', path: '/' },
   { name: 'Button', path: '/button' },
   { name: 'Card', path: '/card' },
   { name: 'Checkbox', path: '/checkbox' },
@@ -12,11 +13,21 @@ const navItems = [
   { name: 'Labels', path: '/labels' },
   { name: 'Links', path: '/links' },
   { name: 'Pill', path: '/pill' },
+  { name: 'Playground', path: '/playground' },
   { name: 'Radio', path: '/radio' },
   { name: 'Toast', path: '/toast' },
   { name: 'Toggle', path: '/toggle' },
   { name: 'Tooltip', path: '/tooltip' },
 ]
+
+watch(mageType, (newTheme) => {
+  localStorage.setItem('mageType', newTheme)
+  document.documentElement.setAttribute('data-theme', newTheme)
+})
+
+onMounted(() => {
+  document.documentElement.setAttribute('data-theme', mageType.value)
+})
 </script>
 
 <template>
@@ -28,13 +39,13 @@ const navItems = [
       <div class="mage-type-select">
         <label for="mageType">Mage Type:</label>
         <select id="mageType" v-model="mageType">
-          <option value="fire">Celestial</option>
+          <option value="celestial">Celestial</option>
           <option value="void">Void</option>
           <option value="shadow">Shadow</option>
           <option value="fire">Fire</option>
           <option value="ice">Ice</option>
           <option value="arcane">Arcane</option>
-          <option value="glass cannon">Glass Cannon</option>
+          <option value="glass-cannon">Glass Cannon</option>
         </select>
       </div>
       <h2>Atoms:</h2>
@@ -63,8 +74,13 @@ const navItems = [
 .sidebar {
   width: 280px;
   height: 100vh;
-  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 50%, #f1f5f9 100%);
-  border-right: 1px solid #e2e8f0;
+  background: linear-gradient(
+    135deg,
+    var(--bg-color) 0%,
+    var(--bg-color-light) 50%,
+    var(--bg-color-lighter) 100%
+  );
+  border-right: 1px solid var(--border-color);
   box-shadow: 4px 0 24px 0 rgba(0, 0, 0, 0.06);
   padding: 2rem 1.5rem;
   display: flex;
@@ -78,7 +94,7 @@ const navItems = [
     width: 100%;
     margin-bottom: 2rem;
     padding-bottom: 1.5rem;
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--border-color);
 
     .nav-logo {
       max-width: 120px;
@@ -98,7 +114,7 @@ const navItems = [
   h2 {
     margin: 1.5rem 0 0.75rem 0;
     font-size: 0.875rem;
-    color: #475569;
+    color: var(--text-color-light);
     letter-spacing: 0.05em;
     font-weight: 600;
     text-transform: uppercase;
@@ -114,7 +130,7 @@ const navItems = [
     label {
       font-size: 0.875rem;
       margin-bottom: 0.5rem;
-      color: #475569;
+      color: var(--text-color-light);
       font-weight: 500;
       display: block;
     }
@@ -122,22 +138,22 @@ const navItems = [
     select {
       font-size: 0.875rem;
       padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      color: #334155;
+      border-radius: var(--border-radius-md);
+      border: 1px solid var(--border-color);
+      background: var(--bg-color);
+      color: var(--text-color);
       width: 100%;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
       transition: all 0.2s ease;
 
       &:focus {
-        border-color: #42b983;
+        border-color: var(--primary-color);
         box-shadow: 0 0 0 3px rgba(66, 185, 131, 0.1);
         outline: none;
       }
 
       &:hover {
-        border-color: #94a3b8;
+        border-color: var(--border-color-light);
       }
     }
   }
@@ -160,10 +176,14 @@ const navItems = [
 
         .active {
           font-weight: 600;
-          color: #42b983;
-          background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
-          border: 1px solid #bbf7d0;
-          border-radius: 8px;
+          color: var(--primary-color);
+          background: linear-gradient(
+            135deg,
+            color-mix(in srgb, var(--primary-color), white 90%) 0%,
+            color-mix(in srgb, var(--primary-color), white 95%) 100%
+          );
+          border: 1px solid color-mix(in srgb, var(--primary-color), white 80%);
+          border-radius: var(--border-radius-md);
           padding: 0.75rem 1rem;
           box-shadow: 0 2px 8px rgba(66, 185, 131, 0.15);
         }
@@ -171,18 +191,18 @@ const navItems = [
 
       a {
         display: block;
-        color: #64748b;
+        color: var(--text-color-light);
         text-decoration: none;
         font-size: 0.875rem;
         padding: 0.75rem 1rem;
-        border-radius: 8px;
+        border-radius: var(--border-radius-md);
         transition: all 0.2s ease;
         font-weight: 500;
         position: relative;
 
         &:hover {
-          color: #42b983;
-          background: #f8fafc;
+          color: var(--primary-color);
+          background: var(--bg-color-light);
           transform: translateX(2px);
           box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
         }

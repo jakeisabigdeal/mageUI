@@ -1,26 +1,26 @@
-@import '../sub-atomic/variables.scss';
-@import '../sub-atomic/mixins.scss';
+@use '../sub-atomic/_variables.scss' as *;
+@use '../sub-atomic/_mixins.scss' as *;
 
 .radio {
   display: inline-flex;
   align-items: center;
   cursor: pointer;
-  font-family: $font-stack;
+  font-family: var(--font-family);
   font-size: 1rem;
 
   input[type='radio'] {
     appearance: none;
     width: 18px;
     height: 18px;
-    border: 2px solid $secondary-color;
+    border: 2px solid var(--secondary-color);
     border-radius: 50%;
     margin-right: 0.5rem;
-    background: #fff;
+    background: var(--bg-color);
     transition: border-color 0.3s;
 
     &:checked {
-      border-color: $primary-color;
-      background: $primary-color;
+      border-color: var(--primary-color);
+      background: var(--primary-color);
     }
   }
 

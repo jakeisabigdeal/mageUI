@@ -1,22 +1,22 @@
 // SCSS variables for the project
 // For theme variables, import _shadow.scss (dark) or _fire.scss (warm) instead
 
-// Colors
-$primary-color: #42b983;
-$secondary-color: #35495e;
-$accent-color: #ff6b6b;
-$success-color: #10b981;
-$warning-color: #f59e0b;
-$error-color: #ef4444;
-$info-color: #3b82f6;
-$text-color: #333333;
-$text-color-light: #666666;
-$text-color-lighter: #999999;
-$bg-color: #ffffff;
-$bg-color-light: #f8f9fa;
-$bg-color-lighter: #f1f3f4;
-$border-color: #e0e0e0;
-$border-color-light: #f0f0f0;
+// Colors (now using CSS custom properties for theming)
+$primary-color: var(--primary-color);
+$secondary-color: var(--secondary-color);
+$accent-color: var(--accent-color);
+$success-color: var(--success-color);
+$warning-color: var(--warning-color);
+$error-color: var(--error-color);
+$info-color: var(--info-color);
+$text-color: var(--text-color);
+$text-color-light: var(--text-color-light);
+$text-color-lighter: var(--text-color-lighter);
+$bg-color: var(--bg-color);
+$bg-color-light: var(--bg-color-light);
+$bg-color-lighter: var(--bg-color-lighter);
+$border-color: var(--border-color);
+$border-color-light: var(--border-color-light);
 
 // Typography
 $font-stack: 'Open Sans', Arial, sans-serif;

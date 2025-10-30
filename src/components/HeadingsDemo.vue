@@ -2,7 +2,7 @@
   <div class="demo-container">
     <div class="headings-display">
       <h1 :style="{ color: headingColor }">{{ headingText.h1 }}</h1>
-      <h2 :style="{ color: headingColor }">{{ headingText.h2 }}</h2>
+
       <h3 :style="{ color: headingColor }">{{ headingText.h3 }}</h3>
       <h4 :style="{ color: headingColor }">{{ headingText.h4 }}</h4>
       <h5 :style="{ color: headingColor }">{{ headingText.h5 }}</h5>
@@ -42,7 +42,7 @@ const htmlContent = computed(() => {
     selectedColor.value !== '#333333' ? ` style="color: ${selectedColor.value}"` : ''
   const text = customText.value || 'Heading'
   return `<h1${colorStyle}>H1: ${text}</h1>
-<h2${colorStyle}>H2: ${text}</h2>
+<!-- Removed h2 demo title -->
 <h3${colorStyle}>H3: ${text}</h3>
 <h4${colorStyle}>H4: ${text}</h4>
 <h5${colorStyle}>H5: ${text}</h5>
@@ -88,8 +88,8 @@ const copyHtml = () => {
 </script>
 
 <style scoped lang="scss">
-@import '@/mage/sub-atomic/_variables.scss';
-@import '@/mage/atoms/headings.scss';
+@use '@/mage/sub-atomic/_variables.scss' as *;
+@use '@/mage/atoms/headings.scss' as *;
 
 .demo-container {
   padding: 2rem;
@@ -97,8 +97,9 @@ const copyHtml = () => {
   .headings-display {
     margin-bottom: 2rem;
     padding: 2rem;
-    background: $bg-color-light;
-    border-radius: 8px;
+    background: var(--bg-color-light);
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--border-color);
   }
 }
 </style>

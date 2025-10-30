@@ -1,5 +1,5 @@
 // CSS Reset for SCSS
-@import '_variables.scss';
+@use '_variables.scss' as *;
 
 * {
   margin: 0;
@@ -11,5 +11,5 @@ html,
 body {
   height: 100%;
   font-family: $font-stack;
-  background: #fff;
+  background: var(--bg-color);
 }

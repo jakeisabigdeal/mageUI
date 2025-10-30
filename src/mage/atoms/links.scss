@@ -1,14 +1,14 @@
-@import '../sub-atomic/variables.scss';
-@import '../sub-atomic/mixins.scss';
+@use '../sub-atomic/_variables.scss' as *;
+@use '../sub-atomic/_mixins.scss' as *;
 
 .link {
-  color: $primary-color;
+  color: var(--primary-color);
   text-decoration: none;
-  font-family: $font-stack;
-  @include transition(color);
+  font-family: var(--font-family);
+  transition: var(--transition-base, color 0.2s ease);
 
   &:hover {
-    color: darken($primary-color, 15%);
+    color: color-mix(in srgb, var(--primary-color), black 15%);
     text-decoration: underline;
   }
 
@@ -23,34 +23,34 @@
 
   // Color variations
   &--secondary {
-    color: $secondary-color;
+    color: var(--secondary-color);
 
     &:hover {
-      color: darken($secondary-color, 15%);
+      color: color-mix(in srgb, var(--secondary-color), black 15%);
     }
   }
 
   &--success {
-    color: #10b981;
+    color: var(--success-color, #10b981);
 
     &:hover {
-      color: darken(#10b981, 15%);
+      color: color-mix(in srgb, var(--success-color, #10b981), black 15%);
     }
   }
 
   &--warning {
-    color: #f59e0b;
+    color: var(--warning-color, #f59e0b);
 
     &:hover {
-      color: darken(#f59e0b, 15%);
+      color: color-mix(in srgb, var(--warning-color, #f59e0b), black 15%);
     }
   }
 
   &--error {
-    color: #ef4444;
+    color: var(--error-color, #ef4444);
 
     &:hover {
-      color: darken(#ef4444, 15%);
+      color: color-mix(in srgb, var(--error-color, #ef4444), black 15%);
     }
   }
 

@@ -1,5 +1,5 @@
-@import '../sub-atomic/_variables.scss';
-@import '../sub-atomic/_mixins.scss';
+@use '../sub-atomic/_variables.scss' as *;
+@use '../sub-atomic/_mixins.scss' as *;
 
 .image {
   max-width: 100%;
@@ -7,7 +7,7 @@
   display: block;
 
   &--rounded {
-    border-radius: $border-radius-md;
+    border-radius: var(--border-radius-md);
   }
 
   &--circle {
@@ -15,7 +15,7 @@
   }
 
   &--shadow {
-    box-shadow: $shadow-md;
+    box-shadow: var(--shadow-md, 0 4px 12px rgba(0, 0, 0, 0.15));
   }
 
   &--responsive {

@@ -1,7 +1,5 @@
 <template>
   <div class="demo-container">
-    <h2>Toast Component Demo</h2>
-
     <!-- Interactive Demo -->
     <div class="interactive-demo">
       <h3>Interactive Toast Preview</h3>
@@ -156,8 +154,8 @@ const copyHtml = () => {
 </script>
 
 <style scoped lang="scss">
-@import '@/mage/sub-atomic/_variables.scss';
-@import '@/mage/atoms/toast.scss';
+@use '@/mage/sub-atomic/_variables.scss' as *;
+@use '@/mage/atoms/toast.scss' as *;
 
 .demo-container {
   padding: 2rem;
@@ -167,33 +165,27 @@ const copyHtml = () => {
 
   h2 {
     margin-bottom: 2rem;
-    color: #333;
+    color: var(--font-color-primary);
   }
 
   .interactive-demo {
     margin-bottom: 3rem;
     padding: 2rem;
-    background: $bg-color-light;
-    border-radius: 8px;
-    border: 1px solid $border-color;
+    background: var(--bg-color-light);
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--border-color);
 
     h3 {
       margin-bottom: 1rem;
-      color: #333;
+      color: var(--font-color-primary);
     }
 
     .preview-area {
       padding: 2rem;
-      background: $bg-color;
-      border-radius: $border-radius-sm;
-      background: $bg-color;
-      color: $text-color;
-      border-radius: $border-radius-sm;
-      :focus {
-        border-color: $primary-color;
-        outline: none;
-      }
-      border: 1px solid #eee;
+      background: var(--bg-color);
+      border-radius: var(--border-radius-md);
+      color: var(--font-color-secondary);
+      border: 1px solid var(--border-color);
       text-align: center;
       min-height: 100px;
       display: flex;
@@ -207,8 +199,8 @@ const copyHtml = () => {
 
     h3 {
       margin-bottom: 1.5rem;
-      color: #555;
-      border-bottom: 2px solid #eee;
+      color: var(--font-color-secondary);
+      border-bottom: 2px solid var(--border-color);
       padding-bottom: 0.5rem;
     }
 

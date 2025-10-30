@@ -1,7 +1,5 @@
 <template>
   <div class="demo-container">
-    <h2>Tooltip Component Demo</h2>
-
     <!-- Interactive Demo -->
     <div class="interactive-demo">
       <h3>Interactive Tooltip Preview</h3>
@@ -119,8 +117,8 @@ const copyHtml = () => {
 </script>
 
 <style scoped lang="scss">
-@import '@/mage/sub-atomic/_variables.scss';
-@import '@/mage/atoms/tooltip.scss';
+@use '@/mage/sub-atomic/_variables.scss' as *;
+@use '@/mage/atoms/tooltip.scss' as *;
 
 .demo-container {
   padding: 2rem;
@@ -130,26 +128,26 @@ const copyHtml = () => {
 
   h2 {
     margin-bottom: 2rem;
-    color: #333;
+    color: var(--font-color-primary);
   }
 
   .interactive-demo {
     margin-bottom: 3rem;
     padding: 2rem;
-    background: $bg-color-light;
-    border-radius: 8px;
-    border: 1px solid $border-color;
+    background: var(--bg-color-light);
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--border-color);
 
     h3 {
       margin-bottom: 1rem;
-      color: #333;
+      color: var(--font-color-primary);
     }
 
     .preview-area {
       padding: 2rem;
-      background: $bg-color;
-      border-radius: $border-radius-sm;
-      border: 1px solid #eee;
+      background: var(--bg-color);
+      border-radius: var(--border-radius-md);
+      border: 1px solid var(--border-color);
       text-align: center;
       min-height: 120px;
       display: flex;
@@ -158,9 +156,9 @@ const copyHtml = () => {
 
       .tooltip-trigger {
         padding: 1rem 2rem;
-        background: $primary-color;
-        color: $bg-color;
-        border-radius: $border-radius-sm;
+        background: var(--primary-color);
+        color: var(--bg-color);
+        border-radius: var(--border-radius-md);
         cursor: pointer;
         position: relative;
         display: inline-block;
@@ -172,12 +170,12 @@ const copyHtml = () => {
 
         .tooltip {
           position: absolute;
-          background: $secondary-color;
-          color: #fff;
+          background: var(--secondary-color);
+          color: var(--font-color-inverse);
           padding: 0.5rem 1rem;
-          border-radius: 4px;
+          border-radius: var(--border-radius-sm);
           font-size: 0.875rem;
-          font-family: $font-stack;
+          font-family: var(--font-family);
           box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
           z-index: 1001;
           opacity: 0;
@@ -194,23 +192,23 @@ const copyHtml = () => {
 
     h3 {
       margin-bottom: 1.5rem;
-      color: #555;
-      border-bottom: 2px solid #eee;
+      color: var(--font-color-secondary);
+      border-bottom: 2px solid var(--border-color);
       padding-bottom: 0.5rem;
     }
 
     .example {
       padding: 2rem;
-      background: $bg-color;
-      border-radius: $border-radius-sm;
-      border: 1px solid #eee;
+      background: var(--bg-color);
+      border-radius: var(--border-radius-md);
+      border: 1px solid var(--border-color);
       text-align: center;
 
       .tooltip-trigger {
         padding: 1rem 2rem;
-        background: $primary-color;
-        color: $bg-color;
-        border-radius: $border-radius-sm;
+        background: var(--primary-color);
+        color: var(--bg-color);
+        border-radius: var(--border-radius-md);
         cursor: pointer;
         position: relative;
         display: inline-block;
@@ -222,12 +220,12 @@ const copyHtml = () => {
 
         .tooltip {
           position: absolute;
-          background: $secondary-color;
-          color: #fff;
+          background: var(--secondary-color);
+          color: var(--font-color-inverse);
           padding: 0.5rem 1rem;
-          border-radius: 4px;
+          border-radius: var(--border-radius-sm);
           font-size: 0.875rem;
-          font-family: $font-stack;
+          font-family: var(--font-family);
           box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
           z-index: 1001;
           opacity: 0;
